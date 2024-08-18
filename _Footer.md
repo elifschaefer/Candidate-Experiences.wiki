@@ -3,4 +3,4 @@ Special thanks to the contributors and friends who gave me feedback in every ste
 Alexis Antonio Velez, 
 Dr. Eva Martinez Romero,
 Jean Metz,
-Stephen
+Stephen P.
